@@ -1,0 +1,32 @@
+export const projects = [
+  {
+    num: '01',
+    name: 'Rāhguzar',
+    short: 'Rāhguzar',
+    tint: '#DCD0FF',
+    href: 'https://rahguzar-olive.vercel.app/',
+    live: 'rahguzar-olive.vercel.app',
+    desc: 'Full-stack Pakistan tourism platform: 13 destinations, 195 hotels and 200+ restaurants, with JWT auth, an altitude-based elevation-trail view and a Groq/Llama 3.1 travel assistant fed live weather data.',
+    tags: ['React (Vite)', 'Node / Express', 'MongoDB', 'Groq AI'],
+  },
+  {
+    num: '02',
+    name: 'LawHub',
+    short: 'LawHub',
+    tint: '#FFD9A8',
+    href: null,
+    live: null,
+    desc: 'Final-year project: an AI-enhanced legal services marketplace connecting clients with verified lawyers across 22 specializations. I owned the mobile UI, from Figma flows to role-based onboarding, profiles and consultation screens.',
+    tags: ['Flutter', 'Firebase', 'Next.js 14', 'Figma'],
+  },
+  {
+    num: '03',
+    name: 'Legal Case Viewer',
+    short: 'Case Viewer',
+    tint: '#CDEBD6',
+    href: null,
+    live: null,
+    desc: 'A mobile app for a legal department to check case status, hearing dates and dashboards from a phone: charts, searchable case list, hearing calendar, PDF summaries and permission-based access.',
+    tags: ['React Native', 'Expo', 'TypeScript', 'MySQL'],
+  },
+];

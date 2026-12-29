@@ -1,0 +1,28 @@
+/* Design tokens — change the accent here to re-colour the whole site. */
+:root {
+  --accent: #6d3fd8;
+  --on-accent: #ffffff;
+  --accent-ink: #6d3fd8;       /* accent used as text/lines on light backgrounds */
+  --accent-on-dark: #b49fec;   /* accent used as text on dark backgrounds */
+
+  --paper: #fafaf7;
+  --paper-2: #f0efe8;
+  --ink: #111111;
+  --ink-2: #3a3a36;
+  --muted: #55554f;
+  --line: #d6d5ce;
+
+  --dark: #0e0e0e;
+  --dark-line: #2e2e2b;
+  --on-dark: #f2f2ee;
+  --on-dark-muted: #b8b8b2;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --font-hand: 'Kalam', cursive;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --max: 1200px;
+  --pad: 5%;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
