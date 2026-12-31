@@ -58,7 +58,7 @@ export default function Hero() {
         <div className="polaroid sway">
           <span className="tape" aria-hidden="true" />
           <div className="polaroid-img">
-            <img src="/anas-portrait.webp" alt="Portrait of Anas Zia in a grey shirt" width="900" height="1124" />
+            <img src="/anas-portrait.webp" alt="Portrait of Anas Zia in a navy suit and tie" width="320" height="400" />
           </div>
           <span className="polaroid-caption">Anas, 2026</span>
         </div>

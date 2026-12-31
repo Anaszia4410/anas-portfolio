@@ -27,6 +27,9 @@
 .bob { animation: bob 4s ease-in-out infinite; }
 
 @keyframes glow { 50% { box-shadow: 0 0 0 6px rgba(109, 63, 216, .2); } }
+
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, .7); } 100% { box-shadow: 0 0 0 9px rgba(255, 255, 255, 0); } }
+.pulse { animation: pulse 1.8s ease-out infinite; }
 .glow { animation: glow 2s ease-in-out infinite; }
 
 @keyframes slide { to { transform: translateX(-50%); } }
@@ -40,13 +43,11 @@
 .btn:hover { translate: 0 -3px; box-shadow: 0 10px 24px rgba(0, 0, 0, .15); }
 .lift { transition: translate .3s; }
 .lift:hover { translate: 0 -6px; }
-.pv { transition: transform .45s var(--ease); }
-a.row:hover .pv { transform: rotate(-3deg) scale(1.05); }
-.pv-bars .b1 { transition: height .45s var(--ease); }
-a.row:hover .pv-bars .b1 { height: 100%; }
-.arr { display: inline-block; transition: transform .3s; }
+.mock-browser, .mock-phone { transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
+a.row:hover .mock-browser, .row:hover .mock-phone { transform: translateY(-6px) rotate(-2deg) scale(1.04); }
+.row { transition: background .25s, box-shadow .3s, border-radius .3s; }
+.arr { transition: transform .3s; }
 a.row:hover .arr { transform: translate(6px, -6px); }
-.row { transition: background .25s; }
 
 /* ---- on scroll (Chrome, Edge, Safari 26+; other browsers simply show everything) ---- */
 @keyframes reveal { from { opacity: 0; transform: translateY(50px); } }
@@ -68,6 +69,6 @@ a.row:hover .arr { transform: translate(6px, -6px); }
 
 /* ---- respect "reduce motion" ---- */
 @media (prefers-reduced-motion: reduce) {
-  .rise, .write, .draw, .sway, .bob, .glow, .track, .star { animation: none; }
-  .btn, .lift, .pv, .arr, .pv-bars .b1 { transition: none; }
+  .rise, .write, .draw, .sway, .bob, .glow, .track, .star, .pulse { animation: none; }
+  .btn, .lift, .arr, .rail-icon, .rail-text, .mock-browser, .mock-phone, .row, .card, .chip { transition: none; }
 }

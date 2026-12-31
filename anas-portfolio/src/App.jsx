@@ -1,5 +1,6 @@
 import ProgressBar from './components/ProgressBar.jsx';
 import Header from './components/Header.jsx';
+import SideRails from './components/SideRails.jsx';
 import Hero from './components/Hero.jsx';
 import Ticker from './components/Ticker.jsx';
 import Work from './components/Work.jsx';
@@ -13,6 +14,7 @@ export default function App() {
   return (
     <>
       <ProgressBar />
+      <SideRails />
       <Header />
       <main>
         <Hero />

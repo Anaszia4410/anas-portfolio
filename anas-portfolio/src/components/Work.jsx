@@ -1,5 +1,6 @@
 import { projects } from '../data/projects.js';
 import Scribble from './Scribble.jsx';
+import ProjectMock from './ProjectMock.jsx';
 
 function ProjectBody({ p }) {
   return (
@@ -15,14 +16,7 @@ function ProjectBody({ p }) {
           ))}
         </div>
       </div>
-      <div className="pv" aria-hidden="true" style={{ backgroundColor: p.tint }}>
-        <span className="pv-name">{p.short}</span>
-        <div className="pv-bars">
-          <div className="b1" />
-          <div className="b2" />
-          <div className="b3" />
-        </div>
-      </div>
+      <ProjectMock variant={p.mock} tint={p.tint} />
       <span className="arr" aria-hidden="true">{p.href ? '↗' : ''}</span>
     </>
   );
