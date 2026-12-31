@@ -1,4 +1,4 @@
-import { contact } from '../data/contact.js';
+﻿import { contact } from '../data/contact.js';
 
 export default function Hero() {
   return (
@@ -63,7 +63,7 @@ export default function Hero() {
           <span className="polaroid-caption">Anas, 2026</span>
         </div>
         <div className="photo-note bob">
-          <span>currently interning @ NHA</span>
+          <span>ideas in, apps out ✦</span>
           <svg aria-hidden="true" width="40" height="44" viewBox="0 0 40 44">
             <path
               className="draw d6"
